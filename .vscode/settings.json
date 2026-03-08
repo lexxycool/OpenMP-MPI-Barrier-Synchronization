@@ -1,0 +1,8 @@
+{
+    "editor.codeActionWidget.includeNearbyQuickFixes": false,
+    "editor.quickSuggestions": {
+        "other": "off"
+    },
+    "editor.suggest.selectionMode": "never",
+    "dotnet.quickInfo.showRemarksInQuickInfo": false
+}
